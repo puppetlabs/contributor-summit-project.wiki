@@ -4,7 +4,7 @@
 
 In order to complete this process, you will first need to add the following gems to your Gemfile and update your Rakefile with a new require. 
 
-These include the custom rules and cops required: 
+These gems include the custom rules and cops required: 
 
 ### Prepare Gemfile
 
