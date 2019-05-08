@@ -40,8 +40,7 @@ fixtures:
 
 ### [Start marking your strings for translation (Ruby)](https://github.com/puppetlabs/contributor-summit-project/wiki/Puppet-Module-i18n:-Ruby-Code#start-marking-your-strings-for-translation-ruby)
 
-### [Generate the `pot` file for translation (Ruby)](
-https://github.com/puppetlabs/contributor-summit-project/wiki/Puppet-Module-i18n:-Ruby-Code#generate-the-pot-file-for-translation-ruby
+### [Generate the `pot` file for translation (Ruby)](https://github.com/puppetlabs/contributor-summit-project/wiki/Puppet-Module-i18n:-Ruby-Code#generate-the-pot-file-for-translation-ruby)
 
 ## Puppet Code
 
