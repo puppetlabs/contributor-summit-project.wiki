@@ -42,17 +42,6 @@ fixtures:
 
 ### [Generate the `pot` file for translation (Ruby)](https://github.com/puppetlabs/contributor-summit-project/wiki/Intl-izing-your-Module:-Ruby-Code#generate-the-pot-file-for-translation-ruby)
 
-Now that you have decorated the code you should run the below command in order to generate the .pot file:
-
-```
-bundle exec rake gettext:pot
-```
-
-This command should result in the creation of a file called #{module_name}.pot, i.e. puppetlabs-accounts.pot, within the locales folder. Once this file is generated make sure to examine it and check for any duplicates as these can cause error's further down in the code when we merge the separate .pot files.
-
-
-
-
 ## Puppet Code
 
 ### Start marking your strings for translation (Puppet)
