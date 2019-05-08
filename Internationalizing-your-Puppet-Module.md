@@ -37,8 +37,10 @@ fixtures:
 ```
 
 ## Ruby Code
+
 ### [Start marking your strings for translation (Ruby)](https://github.com/puppetlabs/contributor-summit-project/wiki/Ruby-Code#start-marking-your-strings-for-translation-ruby)
-### Generate the `pot` file for translation (Ruby)
+
+### [Generate the `pot` file for translation (Ruby)](https://github.com/puppetlabs/contributor-summit-project/wiki/Intl-izing-your-Module:-Ruby-Code#generate-the-pot-file-for-translation-ruby)
 
 Now that you have decorated the code you should run the below command in order to generate the .pot file:
 
