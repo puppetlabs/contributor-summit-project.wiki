@@ -37,49 +37,7 @@ fixtures:
 ```
 
 ## Ruby Code
-### Start marking your strings for translation (Ruby)
-
-Starting with Ruby code, you are going to use Rubocop to aid you with string decoration. As you have included the gems, they will be enabled by default. 
-
-Run Rubocop and it will return all your rule violations which will point you in the right direction for string decoration.
-
-The rubocop run can be altered by adding certain flags to it, the primary ones being `-a` which will cause it to attempt to autocorrect the decorations and `--display-cop-names` which will cause additional information regarding the exact cop/rule that the code has violated.
-
-*At this point in time, only warn and error methods are supported, all others must be located manually.*
-
-```
-# Standard Run
-bundle exec rake rubocop
-# Autofix Run
-bundle exec rake rubocop:auto_correct
- 
-# Additional Information Run
-bundle exec rubocop lib --display-cop-names
-
-```
-
-Some examples of decorated code can be seen below, with the original line shown above it:
-
-```
-# Simple String
-raise ArgumentError, "Unmatched double quote"
-raise ArgumentError, _('Unmatched double quote')
- 
-# Concatenated String
-raise ArgumentError, "Unmatched " + "double quote"
-raise ArgumentError, _('Unmatched double quote')
- 
-# Interpolated String
-raise ArgumentError, "Unmatched double quote: #{str.inspect}" if garbage
-raise ArgumentError, _('Unmatched double quote: %{str_inspect}') % { str_inspect: str.inspect } if garbage
- 
-# Multiline String
-raise ArgumentError, "Unmatched " \
-                     "double quote"
-raise ArgumentError, _('Unmatched double quote')
-
-```
-
+### [Start marking your strings for translation (Ruby)](https://github.com/puppetlabs/contributor-summit-project/wiki/Ruby-Code#start-marking-your-strings-for-translation-ruby)
 ### Generate the `pot` file for translation (Ruby)
 
 Now that you have decorated the code you should run the below command in order to generate the .pot file:
