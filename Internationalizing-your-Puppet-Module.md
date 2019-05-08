@@ -6,11 +6,11 @@ In order to complete this process, you will first need to add the following gems
 
 These gems include the custom rules and cops required: 
 
-### Prepare Gemfile
+### [Prepare Gemfile](https://github.com/puppetlabs/contributor-summit-project/wiki/Puppet-Module-i18n:-Setting-up#setting-up)
 
-### Prepare Rakefile
+### [Prepare Rakefile](https://github.com/puppetlabs/contributor-summit-project/wiki/Puppet-Module-i18n:-Setting-up#prepare-rakefile)
 
-### Install module dependency 
+### [Install module dependency](https://github.com/puppetlabs/contributor-summit-project/wiki/Puppet-Module-i18n:-Setting-up#install-module-dependency)
 
 ## Ruby Code
 
