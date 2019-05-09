@@ -1,5 +1,7 @@
 # Internationalizing your Puppet Module
 
+
+
 ## Setting up
 
 In order to complete this process, you will first need to add the following gems to your Gemfile and update your Rakefile with a new require. 
