@@ -1,3 +1,4 @@
+![](https://github.com/puppetlabs/contributor-summit-project/blob/modules-i18n/Puppet-Module-i18n.png)
 
 ## Setting up
 
