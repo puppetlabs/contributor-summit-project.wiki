@@ -25,12 +25,5 @@ These gems include the custom rules and cops required:
 ### [Generate the `pot` file for translation (Puppet)](https://github.com/puppetlabs/contributor-summit-project/wiki/Puppet-Module-i18n:-Puppet-Code#start-marking-your-strings-for-translation-puppet)
 
 ## Metadata
-### Generate the `pot` file for translation (Metadata)
 
-This step can be done by running variations of rake tasks that exist and live in gettext.
-
-```
-bundle exec rake gettext:metadata_pot
-```
-
-This command should result in the creation of a file called #{module_name}_metadata.pot, i.e. puppetlabs-accounts_metadata.pot, located within the locales folder
+### [Generate the `pot` file for translation (Metadata)](https://github.com/puppetlabs/contributor-summit-project/wiki/Puppet-Module-i18n:-Metadata#generate-the-pot-file-for-translation-metadata)
