@@ -49,6 +49,6 @@ Now that you have decorated the code you should run the below command in order t
 bundle exec rake gettext:pot
 ```
 
-This command should result in the creation of a file called #{module_name}.pot, i.e. puppetlabs-accounts.pot, within the locales folder. Once this file is generated make sure to examine it and check for any duplicates as these can cause error's further down in the code when we merge the separate .pot files.
+This command should result in the creation of a file called #{module_name}.pot, i.e. puppetlabs-accounts.pot, within the `locales` folder. Once this file is generated, make sure to examine it and check for any duplicates as these can cause error's further down in the code when we merge the separate `.pot` files.
 
 
