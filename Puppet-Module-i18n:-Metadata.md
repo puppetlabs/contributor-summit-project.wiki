@@ -1,1 +1,9 @@
-xxx
+### Generate the pot file for translation (Metadata)
+
+This step can be done by running variations of rake tasks that exist and live in gettext.
+
+```
+bundle exec rake gettext:metadata_pot
+```
+
+This command should result in the creation of a file called #{module_name}_metadata.pot, i.e. puppetlabs-accounts_metadata.pot, located within the locales folder
