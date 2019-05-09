@@ -1,3 +1,5 @@
+As a <Puppet Module developer>, I want <to make my Module output in another language> so that <other customers can use my module>.
+
 ![](https://github.com/puppetlabs/contributor-summit-project/blob/modules-i18n/Puppet-Module-i18n.png)
 
 ## Setting up
