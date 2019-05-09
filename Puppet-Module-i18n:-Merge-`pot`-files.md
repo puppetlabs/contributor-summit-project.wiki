@@ -13,5 +13,7 @@ brew link gettext --force
 bundle exec rake gettext:merge
 ```
 
-This command should result in the information stored within all three .pot files being merged into one, said file being the one previously created for the decorated ruby strings. If the above command fails, your first step should be checking for duplicate 'msgid's' within the .pot files.
+This command should result in the information stored within all three .pot files being merged into one, said file being the one previously created for the decorated ruby strings. 
+
+If the above command fails, your first step should be checking for duplicate 'msgid's' within the .pot files.
 
