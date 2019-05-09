@@ -8,10 +8,10 @@ At this point in time, only warning and fail methods are supported, all others w
 
 ### Generate the `pot` file for translation (Puppet)
 
-This step can be done by running variations of rake tasks that exist and live in gettext.
+This step can be done by running variations of rake tasks that exist and live in `gettext`.
 
 ```
 bundle exec rake generate_puppet_pot
 ```
 
-This command should result in the creation of a file called puppet.pot within the locales folder, as with the ruby file make sure to check for duplications.
+This command should result in the creation of a file called `puppet.pot` within the `locales` folder, as with the ruby file, make sure to check for duplications.
