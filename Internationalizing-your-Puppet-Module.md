@@ -1,6 +1,3 @@
-# Internationalizing your Puppet Module
-
-
 
 ## Setting up
 
