@@ -8,7 +8,7 @@ At this point in time, only warning and fail methods are supported, all others w
 
 ### Generate the `pot` file for translation (Puppet)
 
-This step can be done by running variations of rake tasks that exist and live in `gettext`.
+This step can be done by running variations of rake tasks that exist and live in [gettext](https://github.com/puppetlabs/gettext-setup-gem).
 
 ```
 bundle exec rake generate_puppet_pot
