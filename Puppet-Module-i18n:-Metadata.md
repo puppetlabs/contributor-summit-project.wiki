@@ -1,6 +1,6 @@
 ### Generate the pot file for translation (Metadata)
 
-This step can be done by running variations of rake tasks that exist and live in gettext.
+This step can be done by running variations of rake tasks that exist and live in [gettext])(https://github.com/puppetlabs/gettext-setup-gem).
 
 ```
 bundle exec rake gettext:metadata_pot
