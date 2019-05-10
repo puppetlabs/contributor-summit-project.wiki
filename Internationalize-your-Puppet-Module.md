@@ -36,4 +36,6 @@ One place you can submit your `pot` file for localization is [Transifex](https:/
 
 Create an account, then a project folder. Make sure you specify that your module is an open source project.
 
-Upload your `.pot` file and specify what language to translate to.
+There is no change for hosting your source content.
+
+Upload your `.pot` file and specify what language to translate it to.
