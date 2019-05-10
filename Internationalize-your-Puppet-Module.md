@@ -6,8 +6,6 @@ This document takes you through the steps on how to internationalize your Puppet
 
 ## Setting up
 
-You will first need to add gems to your `Gemfile` and update your `Rakefile` with a new require. 
-
 ### [Prepare Gemfile](https://github.com/puppetlabs/contributor-summit-project/wiki/Puppet-Module-i18n:-Setting-up#setting-up)
 
 ### [Prepare Rakefile](https://github.com/puppetlabs/contributor-summit-project/wiki/Puppet-Module-i18n:-Setting-up#prepare-rakefile)
