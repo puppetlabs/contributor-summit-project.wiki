@@ -1,0 +1,1 @@
+![Contributor Summit Project Month](https://github.com/puppetlabs/contributor-summit-project/raw/master/puppet-contributor-summit-project-month.png)
