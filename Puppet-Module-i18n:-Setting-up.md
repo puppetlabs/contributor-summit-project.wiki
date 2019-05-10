@@ -25,7 +25,7 @@ puppet_pot_generator/rake_tasks
 
 You will also need to install a module called [puppetlabs-translate](http://github.com/puppetlabs/puppetlabs-translate) by adding it to fixtures file and then declaring it within the metadata, examples of which can be seen below. This does all the clever things such as generate a `pot` file based on the decorated strings that you have within the module.
 
-fixtures.yml: 
+`.fixtures.yml`:
 
 ```yaml
 fixtures:
