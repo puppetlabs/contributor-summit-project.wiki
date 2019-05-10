@@ -39,3 +39,5 @@ Create an account, then a project folder. Make sure you specify that your module
 Upload your `.pot` file and specify what language to translate it to.
 
 ## Post-localization
+
+...
