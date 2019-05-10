@@ -30,6 +30,8 @@ You will first need to add gems to your `Gemfile` and update your `Rakefile` wit
 
 ### [Generate the `pot` file for translation (Metadata)](https://github.com/puppetlabs/contributor-summit-project/wiki/Puppet-Module-i18n:-Metadata#generate-the-pot-file-for-translation-metadata)
 
+## Producing a single `.pot` file for Localization
+
 ## Localization
 
 One place you can submit your `pot` file for localization is [Transifex](https://www.transifex.com/).
