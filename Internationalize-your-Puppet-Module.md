@@ -40,4 +40,4 @@ Upload your `.pot` file and specify what language to translate it to.
 
 ## Post-localization
 
-...
+to be added
