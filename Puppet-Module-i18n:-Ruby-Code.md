@@ -6,7 +6,7 @@ Run RuboCop and it will return all your rule violations which will point you in 
 
 The RuboCop run can be altered by adding certain flags to it, the primary ones being `-a` which will cause it to attempt to autocorrect the decorations and `--display-cop-names` which will cause additional information regarding the exact cop/rule that the code has violated.
 
-*At this point in time, only warn and error methods are supported, all others must be located manually.*
+*At this point in time, **only warn and error methods are supported**, all others must be located manually.*
 
 ```
 # Standard Run
@@ -43,7 +43,7 @@ raise ArgumentError, _('Unmatched double quote')
 
 ### Generate the `pot` file for translation (Ruby)
 
-Now that you have decorated the code, you should run the below command in order to generate the `.pot` file:
+Now that you have decorated the code, you should run the following command to generate the `.pot` file:
 
 ```
 bundle exec rake gettext:pot
