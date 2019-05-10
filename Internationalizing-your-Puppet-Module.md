@@ -32,4 +32,4 @@ You will first need to add gems to your `Gemfile` and update your `Rakefile` wit
 
 ## Localization
 
-[to be added]
+Once place you can get your `pot` file localized is Transifex. Create an account, then a project folder, and then  upload your `.pot` file and specify what language to translate to.
