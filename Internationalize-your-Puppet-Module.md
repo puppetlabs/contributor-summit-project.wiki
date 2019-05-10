@@ -34,8 +34,6 @@ You will first need to add gems to your `Gemfile` and update your `Rakefile` wit
 
 One place you can submit your `pot` file for localization is [Transifex](https://www.transifex.com/).
 
-Create an account, then a project folder. Make sure you specify that your module is an open source project.
-
-There is no change for hosting your source content.
+Create an account, then a project folder. Make sure you specify that your module is an open source project. There is no charge for hosting your source content.
 
 Upload your `.pot` file and specify what language to translate it to.
