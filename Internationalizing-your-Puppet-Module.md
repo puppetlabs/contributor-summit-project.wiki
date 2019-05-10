@@ -29,3 +29,5 @@ You will first need to add gems to your `Gemfile` and update your `Rakefile` wit
 ## Metadata
 
 ### [Generate the `pot` file for translation (Metadata)](https://github.com/puppetlabs/contributor-summit-project/wiki/Puppet-Module-i18n:-Metadata#generate-the-pot-file-for-translation-metadata)
+
+## Localization
