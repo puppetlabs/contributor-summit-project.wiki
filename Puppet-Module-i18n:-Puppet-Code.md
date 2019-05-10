@@ -4,7 +4,7 @@ In order to decorate Puppet Code, you will be using a tool called `puppet-lint` 
 
 Much like with `RuboCop`, `puppet-lint` can't attempt to autocorrect the violations if the `–fix` flag is added to the command, although it will not work on interpolated strings.
 
-At this point in time, *only warning and fail methods are supported, all others will have to be manually tracked down.*
+*At this point in time, **only warning and fail methods are supported**, all others will have to be manually tracked down.*
 
 ### Generate the `pot` file for translation (Puppet)
 
