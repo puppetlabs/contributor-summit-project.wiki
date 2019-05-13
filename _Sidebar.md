@@ -2,3 +2,4 @@
 * [Ruby Code](https://github.com/puppetlabs/contributor-summit-project/wiki/Puppet-Module-i18n:-Ruby-Code)
 * [Puppet Code](https://github.com/puppetlabs/contributor-summit-project/wiki/Puppet-Module-i18n:-Puppet-Code)
 * [Metadata](https://github.com/puppetlabs/contributor-summit-project/wiki/Puppet-Module-i18n:-Metadata)
+* [Producing a single `.pot` file for localization](https://github.com/puppetlabs/contributor-summit-project/wiki/Producing-a-single-%22.pot%22-file-for-localization)
