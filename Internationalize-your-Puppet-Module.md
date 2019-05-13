@@ -20,9 +20,9 @@ This document takes you through the steps on how to internationalize your Puppet
 
 ## Puppet Code
 
-### [Start marking your strings for translation (Puppet)](https://github.com/puppetlabs/contributor-summit-project/wiki/2.-Puppet-Module-i18n:-Puppet-Code#start-marking-your-strings-for-translation-puppet)
+### [Start marking your strings for translation (Puppet)](https://github.com/puppetlabs/contributor-summit-project/wiki/Puppet-Module-i18n:-Puppet-Code#start-marking-your-strings-for-translation-puppet)
 
-### [Generate the `pot` file for translation (Puppet)](https://github.com/puppetlabs/contributor-summit-project/wiki/2.-Puppet-Module-i18n:-Puppet-Code#start-marking-your-strings-for-translation-puppet)
+### [Generate the `pot` file for translation (Puppet)](https://github.com/puppetlabs/contributor-summit-project/wiki/Puppet-Module-i18n:-Puppet-Code#start-marking-your-strings-for-translation-puppet)
 
 ## Metadata
 
