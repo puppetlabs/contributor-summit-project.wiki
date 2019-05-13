@@ -1,4 +1,4 @@
-1. [Internationalize your Puppet Module](https://github.com/puppetlabs/contributor-summit-project/wiki/Internationalize-your-Puppet-Module)
+[Internationalize your Puppet Module](https://github.com/puppetlabs/contributor-summit-project/wiki/Internationalize-your-Puppet-Module)
 1. [Setting up](https://github.com/puppetlabs/contributor-summit-project/wiki/Puppet-Module-i18n:-Setting-up)
 1. [Ruby Code](https://github.com/puppetlabs/contributor-summit-project/wiki/Puppet-Module-i18n:-Ruby-Code)
 1. [Puppet Code](https://github.com/puppetlabs/contributor-summit-project/wiki/Puppet-Module-i18n:-Puppet-Code)
