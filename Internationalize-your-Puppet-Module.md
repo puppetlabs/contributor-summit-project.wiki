@@ -14,15 +14,15 @@ This document takes you through the steps on how to internationalize your Puppet
 
 ## Ruby Code
 
-### [Start marking your strings for translation (Ruby)](https://github.com/puppetlabs/contributor-summit-project/wiki/Puppet-Module-i18n:-Ruby-Code#start-marking-your-strings-for-translation-ruby)
+### [Start marking your strings for translation (Ruby)](https://github.com/puppetlabs/contributor-summit-project/wiki/1.-Puppet-Module-i18n:-Ruby-Code#start-marking-your-strings-for-translation-ruby)
 
-### [Generate the `pot` file for translation (Ruby)](https://github.com/puppetlabs/contributor-summit-project/wiki/Puppet-Module-i18n:-Ruby-Code#generate-the-pot-file-for-translation-ruby)
+### [Generate the `pot` file for translation (Ruby)](https://github.com/puppetlabs/contributor-summit-project/wiki/1.-Puppet-Module-i18n:-Ruby-Code#generate-the-pot-file-for-translation-ruby)
 
 ## Puppet Code
 
-### [Start marking your strings for translation (Puppet)](https://github.com/puppetlabs/contributor-summit-project/wiki/Puppet-Module-i18n:-Puppet-Code#start-marking-your-strings-for-translation-puppet)
+### [Start marking your strings for translation (Puppet)](https://github.com/puppetlabs/contributor-summit-project/wiki/2.-Puppet-Module-i18n:-Puppet-Code#start-marking-your-strings-for-translation-puppet)
 
-### [Generate the `pot` file for translation (Puppet)](https://github.com/puppetlabs/contributor-summit-project/wiki/Puppet-Module-i18n:-Puppet-Code#start-marking-your-strings-for-translation-puppet)
+### [Generate the `pot` file for translation (Puppet)](https://github.com/puppetlabs/contributor-summit-project/wiki/2.-Puppet-Module-i18n:-Puppet-Code#start-marking-your-strings-for-translation-puppet)
 
 ## Metadata
 
