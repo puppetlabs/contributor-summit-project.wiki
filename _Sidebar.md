@@ -1,3 +1,3 @@
 * [Internationalize your Puppet Module](https://github.com/puppetlabs/contributor-summit-project/wiki/Internationalize-your-Puppet-Module)
-* item 2
+* [Ruby Code](https://github.com/puppetlabs/contributor-summit-project/wiki/Puppet-Module-i18n:-Ruby-Code)
 * item 3
