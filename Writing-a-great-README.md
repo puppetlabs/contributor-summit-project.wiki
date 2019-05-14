@@ -74,3 +74,7 @@ Instead, show them how to install it. If it's a complex install process, link to
 Now you've got a README that does its job well. It grabs the attention of people
 who have the problem your tool was designed to solve and convinces them to learn more
 and try it out.
+
+### Examples
+
+See a curated list of pretty decent REAME examples at https://github.com/matiassingers/awesome-readme
