@@ -5,3 +5,4 @@
 1. [Module metadata](https://github.com/puppetlabs/contributor-summit-project/wiki/Puppet-Module-i18n:-Metadata)
 1. [Producing a single `.pot` file for localization](https://github.com/puppetlabs/contributor-summit-project/wiki/Producing-a-single-%22.pot%22-file-for-localization)
 1. [After your module `.pot` file is localized](https://github.com/puppetlabs/contributor-summit-project/wiki/After-your-module-%60.pot%60-file-is-localized)
+1. [Localizing README.md](https://github.com/puppetlabs/contributor-summit-project/wiki/Localizing-README.md)
