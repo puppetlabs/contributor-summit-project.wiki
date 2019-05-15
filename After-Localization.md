@@ -1,0 +1,1 @@
+The localized filename should be `module-name`.po and should reside under the `locales\locale-id`.
