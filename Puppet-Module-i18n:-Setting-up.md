@@ -8,6 +8,7 @@ These gems include the custom rules and cops required:
 
 ```
 gem "puppet-lint-i18n"
+
 gem "rubocop-i18n"
 gem "rubocop-rspec"
 
