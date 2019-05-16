@@ -12,6 +12,9 @@ gem "puppet-lint-i18n"
 gem "rubocop-i18n"
 gem "rubocop-rspec"
 ```
+
+Example: https://github.com/puppetlabs/puppetlabs-mysql/blob/master/Gemfile#L30
+
 ### Prepare Rakefile
 
 Also, update your Rakefile with a new require. 
