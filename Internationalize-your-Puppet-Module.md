@@ -44,4 +44,4 @@ The translator will have to create an account on Transifex in order to contribut
 
 ## Post-localization
 
-After your content is localization. You can download it and then put it in the locales folder under the locale subfolder.
+After your content localization has completed, you can download it and then put it in the locales folder under the locale subfolder.
