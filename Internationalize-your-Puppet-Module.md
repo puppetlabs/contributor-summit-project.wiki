@@ -44,4 +44,6 @@ The translator will have to create an account on Transifex in order to contribut
 
 ## Post-localization
 
-After your content localization has completed, you can download it and then put it in the locales folder under the locale subfolder as `<your-module-name>.po`.
+After your content localization has completed, you can download it, rename it as `<your-module-name>.po`, and then put it in the locales folder.
+
+`your-module-name/locales/locale-id/your-module-name.po`
