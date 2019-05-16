@@ -17,8 +17,7 @@ gem "rubocop-rspec"
 Also, update your Rakefile with a new require. 
 
 ```
-puppet_pot_generator/rake_tasks
-
+require 'puppet_pot_generator/rake_tasks'
 ```
 
 Example: https://github.com/puppetlabs/puppetlabs-mysql/blob/master/Rakefile#L6
