@@ -38,6 +38,10 @@ Create an account, then a project folder. Make sure you specify that your module
 
 Upload your `.pot` file and specify what language to translate it to.
 
+You can request community-sourced localization.
+
+The translator will have to create an account on Transifex in order to contribute to the localization of your `.pot` file. 
+
 ## Post-localization
 
-to be added
+After your content is localization. You can download it and then put it in the locales folder under the locale subfolder.
