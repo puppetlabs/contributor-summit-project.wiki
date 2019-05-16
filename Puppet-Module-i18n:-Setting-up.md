@@ -11,7 +11,6 @@ gem "puppet-lint-i18n"
 
 gem "rubocop-i18n"
 gem "rubocop-rspec"
-
 ```
 ### Prepare Rakefile
 
