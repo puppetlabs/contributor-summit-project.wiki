@@ -43,3 +43,5 @@ fixtures:
     "translate": "https://github.com/puppetlabs/puppetlabs-translate"
 
 ```
+
+Example: https://github.com/puppetlabs/puppetlabs-mysql/blob/master/.fixtures.yml#L4
