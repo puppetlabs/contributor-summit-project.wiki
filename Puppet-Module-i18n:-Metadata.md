@@ -7,3 +7,5 @@ bundle exec rake gettext:metadata_pot
 ```
 
 This command should result in the creation of a file called `#{module_name}_metadata.pot` (i.e., puppetlabs-accounts_metadata.pot) located within the `locales` folder.
+
+The two fields that will be exposed for localization are `summary` and `description`. 
