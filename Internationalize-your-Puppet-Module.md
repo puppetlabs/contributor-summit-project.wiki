@@ -26,7 +26,7 @@ This document takes you through the steps on how to internationalize your Puppet
 
 ## Metadata
 
-### [Generate the `pot` file for translation (Metadata)](https://github.com/puppetlabs/contributor-summit-project/wiki/Puppet-Module-i18n:-Metadata#generate-the-pot-file-for-translation-metadata)
+### [Generate the `pot` file for translation (Metadata)](https://github.com/puppetlabs/contributor-summit-project/wiki/Module-metadata#generate-the-pot-file-for-translation-metadata)
 
 ## [Produce a single `pot` file for Localization](https://github.com/puppetlabs/contributor-summit-project/wiki/Produce-a-single-%22.pot%22-file-for-localization)
 
