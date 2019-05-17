@@ -3,7 +3,7 @@
 Now that you have your three `.pot` files, it is time to merge them into one:
 
 ```
-# This is to fix an error were the required gem 'msgcat' cannot be found
+# This is to fix an error if the required gem 'msgcat' cannot be found
 
 echo 'export PATH="/usr/local/opt/gettext/bin:$PATH"' >> ~/.zshrc
 brew link gettext --force
