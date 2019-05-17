@@ -25,7 +25,7 @@ require 'puppet_pot_generator/rake_tasks'
 
 Example: https://github.com/puppetlabs/puppetlabs-mysql/blob/master/Rakefile#L6
 
-### Installs gem specified in your Gemfile
+### Install gems specified in your Gemfile
 
 ```
 bundle install
