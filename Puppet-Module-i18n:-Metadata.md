@@ -8,6 +8,10 @@ bundle exec rake gettext:metadata_pot
 
 This command should result in the creation of a file called `#{module_name}_metadata.pot` (i.e., puppetlabs-accounts_metadata.pot) located within the `locales` folder.
 
+According to the [Puppet Module Metadata]() page:
+
+> The Forge requires modules to contain the metadata.json file. The Forge uses the metadata to create the module's information page and to provide important information to users installing the module. 
+
 The two fields that will be exposed for localization are `summary` and `description`. 
 
 
