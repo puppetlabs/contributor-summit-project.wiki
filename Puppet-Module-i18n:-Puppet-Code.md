@@ -1,4 +1,4 @@
-### Start marking your strings for translation (Puppet)
+### Mark your strings for translation (Puppet)
 
 In order to decorate Puppet Code, you will be using a tool called `puppet-lint` which in this case fulfills much of the same role as RuboCop. When run, it will track down any and all instances where decoration is required and output them to you in a simple format.
 
