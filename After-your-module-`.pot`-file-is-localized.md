@@ -1,4 +1,4 @@
-When your module `.pot` file that returns from localization, it should be named `<module-name>.po` and it should reside under the `<module-name>\locales\locale-id` folder.
+When your module `.pot` file returns from localization, it should be named `<module-name>.po` and it should reside under the `<module-name>\locales\locale-id` folder.
 
 ### Example
 
