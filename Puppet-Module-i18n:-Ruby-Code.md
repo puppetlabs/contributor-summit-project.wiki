@@ -1,4 +1,4 @@
-### Start marking your strings for translation (Ruby)
+### Mark your strings for translation (Ruby)
 
 Starting with Ruby code, you are going to use RuboCop to aid you with string decoration. As you have included the gems, they will be enabled by default. 
 
