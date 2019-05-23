@@ -2,7 +2,7 @@
 
 Now that you have your three `.pot` files, it's time to merge them into one:
 
-**Do the following at the command prompt to fix an error if the required gem `msgcat` cannot be found:**
+*Do the following at the command prompt to fix an error if the required gem `msgcat` cannot be found:*
 
 ```
 echo 'export PATH="/usr/local/opt/gettext/bin:$PATH"' >> ~/.zshrc
