@@ -1,8 +1,6 @@
-![](https://github.com/puppetlabs/contributor-summit-project/blob/modules-i18n/Puppet-Module-L10n.png)
-
 When your `.pot` file returns from localization, put it in the `<module-name>\locales\locale-id` folder and name it `<module-name>.po`.
 
-### Example
+![](https://github.com/puppetlabs/contributor-summit-project/blob/modules-i18n/Puppet-Module-L10n.png)
 
 **Before localization**:
 
