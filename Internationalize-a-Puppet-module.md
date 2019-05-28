@@ -42,8 +42,8 @@ You can request community-sourced localization.
 
 The translator will have to create an account on Transifex in order to contribute to the localization of your `.pot` file. 
 
-## 6. Post-localization 
+## 6. Name your localization file 
 
-After your content localization has completed, download and rename it as `<your-module-name>.po`, and then put it in the `locales` folder.
+After your file localization is complete, download and rename it as `<your-module-name>.po`, and then put it in the `locales` folder.
 
 `your-module-name/locales/locale-id/your-module-name.po`
