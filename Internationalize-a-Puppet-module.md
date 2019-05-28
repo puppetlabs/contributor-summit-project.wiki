@@ -14,7 +14,7 @@ This document takes you through the following steps:
 
 ## 2. Produce the .pot file from your Ruby code 
 
-[Mark your strings for translation (Ruby)](https://github.com/puppetlabs/contributor-summit-project/wiki/1.-Puppet-Module-i18n:-Ruby-code#start-marking-your-strings-for-translation-ruby)
+[Mark your strings for translation (Ruby)](https://github.com/puppetlabs/contributor-summit-project/wiki/Puppet-Module-i18n:-Ruby-code)
 
 [Generate the `pot` file for translation (Ruby)](https://github.com/puppetlabs/contributor-summit-project/wiki/1.-Puppet-Module-i18n:-Ruby-code#generate-the-pot-file-for-translation-ruby)
 
