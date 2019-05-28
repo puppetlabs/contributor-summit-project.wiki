@@ -1,4 +1,4 @@
-> As an **Independent software developer**, I want **to make my Puppet module output in another language** so that **non-English speaking customers can use my module too**.
+> As an **independent software developer**, I want **to make my Puppet module output in another language** so that **non-English speaking customers can use my module too**.
 
 This document takes you through the steps on how to internationalize your Puppet module.
 
