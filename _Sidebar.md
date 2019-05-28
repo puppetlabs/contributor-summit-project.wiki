@@ -2,7 +2,7 @@
 1. [Setting up](https://github.com/puppetlabs/contributor-summit-project/wiki/Puppet-module-i18n:-Setting-up)
 1. [Puppet Module i18n: Ruby Code](https://github.com/puppetlabs/contributor-summit-project/wiki/Puppet-Module-i18n:-Ruby-Code)
 1. [Mark strings in Puppet code](https://github.com/puppetlabs/contributor-summit-project/wiki/Puppet-Module-i18n:-Puppet-Code)
-1. [Add module metadata](https://github.com/puppetlabs/contributor-summit-project/wiki/Module-metadata)
+1. [Add module metadata](https://github.com/puppetlabs/contributor-summit-project/wiki/Add-module-metadata)
 1. [Produce a single `.pot` file for localization](https://github.com/puppetlabs/contributor-summit-project/wiki/Produce-a-single-%22.pot%22-file-for-localization)
 1. [Name your localization file](https://github.com/puppetlabs/contributor-summit-project/wiki/After-your-module-%60.pot%60-file-is-localized)
 1. [Localize README.md](https://github.com/puppetlabs/contributor-summit-project/wiki/Localize-README.md)
