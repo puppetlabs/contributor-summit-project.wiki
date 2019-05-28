@@ -1,0 +1,1 @@
+# Localize `<module-name>.pot`
