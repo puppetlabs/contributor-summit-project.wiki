@@ -30,17 +30,9 @@ This document takes you through the following steps:
 
 [Produce a single `pot` file for Localization](https://github.com/puppetlabs/contributor-summit-project/wiki/Produce-a-single-%22.pot%22-file-for-localization)
 
-## 5. Localization
+## 5. Ready for Localization
 
-One place you can submit your `pot` file for localization is [Transifex](https://www.transifex.com/).
-
-Create an account, then a project folder. Make sure you specify that your module is an open source project. There is no charge for hosting your source content.
-
-Upload your `.pot` file and specify what language to translate it to.
-
-You can request community-sourced localization.
-
-The translator will have to create an account on Transifex in order to contribute to the localization of your `.pot` file. 
+[Getting it Localized](https://github.com/puppetlabs/contributor-summit-project/wiki/Puppet-module-Localization)
 
 ## 6. Name your localization file 
 
