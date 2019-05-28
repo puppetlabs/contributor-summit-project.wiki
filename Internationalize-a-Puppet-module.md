@@ -26,7 +26,7 @@ This document takes you through the following steps:
 
 ## 4. Produce the .pot file from metadata.json
 
-[Generate the `pot` file for translation (Metadata)](https://github.com/puppetlabs/contributor-summit-project/wiki/Module-metadata#generate-the-pot-file-for-translation-metadata)
+[Generate the `pot` file for translation (Metadata)](https://github.com/puppetlabs/contributor-summit-project/wiki/Add-module-metadata)
 
 ## 5. Produce a single .pot file
 
