@@ -36,7 +36,7 @@ This document takes you through the following steps:
 
 [Getting it Localized](https://github.com/puppetlabs/contributor-summit-project/wiki/Puppet-module-Localization)
 
-[README.md](https://github.com/puppetlabs/contributor-summit-project/wiki/Localize-README.md)
+[Localize README.md](https://github.com/puppetlabs/contributor-summit-project/wiki/Localize-README.md)
 
 ## 7. Name your localization file 
 
