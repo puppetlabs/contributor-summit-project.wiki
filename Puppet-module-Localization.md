@@ -1,1 +1,1 @@
-# Localize `<module-name>.pot`
+## Localize `<module-name>.pot`
