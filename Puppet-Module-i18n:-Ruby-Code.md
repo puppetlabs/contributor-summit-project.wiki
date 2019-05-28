@@ -2,9 +2,9 @@
 
 Starting with Ruby code, you are going to use RuboCop to aid you with string decoration. As you have included the gems, they will be enabled by default. 
 
-Run RuboCop and it will return all your rule violations which will point you in the right direction for string decoration.
+Run RuboCop to return your rule violations, which will point you in the right direction for string decoration.
 
-The RuboCop run can be altered by adding certain flags to it, the primary ones being `-a` which will cause it to attempt to autocorrect the decorations and `--display-cop-names` which will cause additional information regarding the exact cop/rule that the code has violated.
+The RuboCop run can be altered by adding certain flags to it, the primary ones being `-a` which causes it to attempt to autocorrect the decorations and `--display-cop-names` which causes additional information regarding the exact cop/rule that the code has violated.
 
 *At this point in time, **only warn and error methods are supported**, all others must be located manually.*
 
@@ -19,7 +19,7 @@ bundle exec rubocop lib --display-cop-names
 
 ```
 
-Some examples of decorated code can be seen below, with the original line shown above it:
+See below for examples of decorated code, with the original line shown above it:
 
 ```
 # Simple String
@@ -43,14 +43,12 @@ raise ArgumentError, _('Unmatched double quote')
 
 ### Generate the `pot` file for translation (Ruby)
 
-Now that you have decorated the code, you should run the following command to generate the `.pot` file:
+Now that you have decorated the code, run the following command to generate the `.pot` file:
 
 ```
 bundle exec rake gettext:pot
 ```
 
-This command should result in the creation of a file called #{module_name}.pot, i.e. puppetlabs-accounts.pot, within the `locales` folder. 
+This command creates a file called #{module_name}.pot ( puppetlabs-accounts.pot) inside the `locales` folder. 
 
-Once this file is generated, make sure to examine it and check for any duplicates as these can cause errors further down in the code when we merge the separate `.pot` files.
-
-
+Once this file is generated, check for any duplicates as these can cause errors further down in the code when we merge the separate `.pot` files.
