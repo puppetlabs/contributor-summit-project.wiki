@@ -36,6 +36,8 @@ This document takes you through the following steps:
 
 [Getting it Localized](https://github.com/puppetlabs/contributor-summit-project/wiki/Puppet-module-Localization)
 
+[README.md](https://github.com/puppetlabs/contributor-summit-project/wiki/Localize-README.md)
+
 ## 7. Name your localization file 
 
 After your file localization is complete, download and rename it as `<your-module-name>.po`, and then put it in the `locales` folder.
