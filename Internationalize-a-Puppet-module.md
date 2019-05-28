@@ -30,7 +30,7 @@ This document takes you through the following steps:
 
 ## 5. Produce a single .pot file
 
-[Produce a single `pot` file before Localization](https://github.com/puppetlabs/contributor-summit-project/wiki/Produce-a-single-%22.pot%22-file-for-localization)
+[Produce a single `pot` file before Localization](https://github.com/puppetlabs/contributor-summit-project/wiki/Produce-a-single-.pot-file-for-localization)
 
 ## 6. Ready for Localization
 
