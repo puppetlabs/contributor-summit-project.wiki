@@ -40,4 +40,5 @@ Also, [README.md](https://github.com/puppetlabs/contributor-summit-project/wiki/
 
 ## 7. After localization 
 
+[Target locations for the localized files](https://github.com/puppetlabs/contributor-summit-project/wiki/Name-your-localization-file)
 
