@@ -28,13 +28,15 @@ This document takes you through the following steps:
 
 [Generate the `pot` file for translation (Metadata)](https://github.com/puppetlabs/contributor-summit-project/wiki/Module-metadata#generate-the-pot-file-for-translation-metadata)
 
+## 5. Getting Ready for Localization
+
 [Produce a single `pot` file for Localization](https://github.com/puppetlabs/contributor-summit-project/wiki/Produce-a-single-%22.pot%22-file-for-localization)
 
-## 5. Ready for Localization
+## 6. Ready for Localization
 
 [Getting it Localized](https://github.com/puppetlabs/contributor-summit-project/wiki/Puppet-module-Localization)
 
-## 6. Name your localization file 
+## 7. Name your localization file 
 
 After your file localization is complete, download and rename it as `<your-module-name>.po`, and then put it in the `locales` folder.
 
