@@ -4,11 +4,11 @@ When your `.pot` file has been localized, put it in the `<module-name>\locales\l
 
 For example: 
 
-**Before localization**:
+Before localization:
 
 [puppetlabls-mysql.pot](https://github.com/puppetlabs/puppetlabs-mysql/blob/master/locales/puppetlabs-mysql.pot)
 
-**After localization**:
+After localization:
 
 [puppetlabs-mysql.po](https://github.com/puppetlabs/puppetlabs-mysql/blob/master/locales/ja/puppetlabs-mysql.po)
 
