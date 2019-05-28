@@ -6,7 +6,7 @@ Similar to `RuboCop`, `puppet-lint` can't autocorrect the violations if you add 
 
 *At this point in time, **only warning and fail methods are supported**, all others will have to be manually tracked down.*
 
-### Generate the `pot` file for translation (Puppet)
+### Generate the .pot file for translation (Puppet)
 
 To generate a `pot`, run a rake task that exist and live in [gettext](https://github.com/puppetlabs/gettext-setup-gem).
 
