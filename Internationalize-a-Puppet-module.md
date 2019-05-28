@@ -1,8 +1,8 @@
 > As an **independent software developer**, I want **to make my Puppet module output in another language** so that **non-English speaking customers can use my module too**.
 
-This document takes you through the steps on how to internationalize your Puppet module.
-
 ![](https://github.com/puppetlabs/contributor-summit-project/blob/modules-i18n/Puppet-Module-i18n.png)
+
+This document takes you through the following steps:
 
 ## Setting up
 
