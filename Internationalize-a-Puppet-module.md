@@ -34,7 +34,7 @@ This document takes you through the following steps:
 
 ## 6. Ready for Localization
 
-[Getting that .pot file Localized](https://github.com/puppetlabs/contributor-summit-project/wiki/Puppet-module-Localization)
+[Getting that .pot file localized](https://github.com/puppetlabs/contributor-summit-project/wiki/Puppet-module-Localization)
 
 Also, [README.md](https://github.com/puppetlabs/contributor-summit-project/wiki/Localize-README.md)
 
