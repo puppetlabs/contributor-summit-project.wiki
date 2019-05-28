@@ -38,8 +38,6 @@ This document takes you through the following steps:
 
 Also, [README.md](https://github.com/puppetlabs/contributor-summit-project/wiki/Localize-README.md)
 
-## 7. Name your localization file 
+## 7. After localization 
 
-After your file localization is complete, download and rename it as `<your-module-name>.po`, and then put it in the `locales` folder.
 
-`your-module-name/locales/locale-id/your-module-name.po`
