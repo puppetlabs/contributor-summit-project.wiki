@@ -28,7 +28,7 @@ This document takes you through the following steps:
 
 [Generate the `pot` file for translation (Metadata)](https://github.com/puppetlabs/contributor-summit-project/wiki/Module-metadata#generate-the-pot-file-for-translation-metadata)
 
-## 5. Combine the .pot files into one
+## 5. Produce a single `pot` file
 
 [Produce a single `pot` file for Localization](https://github.com/puppetlabs/contributor-summit-project/wiki/Produce-a-single-%22.pot%22-file-for-localization)
 
