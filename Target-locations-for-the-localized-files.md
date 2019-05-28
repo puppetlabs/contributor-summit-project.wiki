@@ -16,7 +16,7 @@ After localization:
 
 ## What about README.md?
 
-Puppet Forge looks in <module-name>/readmes for README_<locale-id>.md if the browser language is not set to English. It will fallback to the default version if the corresponding non-English version is not found.
+Puppet Forge looks in `<module-name>/readmes` for `README_<locale-id>.md` if the browser language is not set to English. It will fallback to the default version if the corresponding non-English version is not found.
 
 For example, the README.md from puppetlabs-mysql gets localized and then goes here:
 
