@@ -32,11 +32,11 @@ This document takes you through the following steps:
 
 [Produce a single .pot file before Localization](https://github.com/puppetlabs/contributor-summit-project/wiki/Produce-a-single-.pot-file-for-localization)
 
-## 6. Ready for Localization
+## 6. Localize your .pot file
 
-[Getting that .pot file localized](https://github.com/puppetlabs/contributor-summit-project/wiki/Puppet-module-Localization)
+[Localize your .pot file](https://github.com/puppetlabs/contributor-summit-project/wiki/Puppet-module-Localization)
 
-Also, [README.md](https://github.com/puppetlabs/contributor-summit-project/wiki/Localize-README.md)
+Localize the [README.md](https://github.com/puppetlabs/contributor-summit-project/wiki/Localize-README.md)
 
 ## 7. After localization 
 
