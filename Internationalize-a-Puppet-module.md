@@ -28,11 +28,11 @@ This document takes you through the following steps:
 
 [Generate the .pot file for translation (Metadata)](https://github.com/puppetlabs/contributor-summit-project/wiki/Add-module-metadata)
 
-## 5. Produce a single .pot file
+## 5. Merge your three .pot files into one
 
 [Produce a single .pot file before Localization](https://github.com/puppetlabs/contributor-summit-project/wiki/Produce-a-single-.pot-file-for-localization)
 
-## 6. Localize your .pot file
+## 6. Localize your one .pot file
 
 [Localize your .pot file](https://github.com/puppetlabs/contributor-summit-project/wiki/Puppet-module-Localization)
 
