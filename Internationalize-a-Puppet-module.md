@@ -36,7 +36,7 @@ This document takes you through the following steps:
 
 [Localize your .pot file](https://github.com/puppetlabs/contributor-summit-project/wiki/Puppet-module-Localization)
 
-Localize the [README.md](https://github.com/puppetlabs/contributor-summit-project/wiki/Localize-README.md)
+[Localize the README.md](https://github.com/puppetlabs/contributor-summit-project/wiki/Localize-README.md)
 
 ## 7. After localization 
 
