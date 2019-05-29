@@ -5,4 +5,3 @@
 1. [Add module metadata](https://github.com/puppetlabs/contributor-summit-project/wiki/Add-module-metadata)
 1. [Produce a single `.pot` file for localization](https://github.com/puppetlabs/contributor-summit-project/wiki/Produce-a-single-.pot-file-for-localization)
 1. [Target location for the localized files](https://github.com/puppetlabs/contributor-summit-project/wiki/Target-locations-for-the-localized-files)
-1. [Localize README.md](https://github.com/puppetlabs/contributor-summit-project/wiki/Localize-README.md)
