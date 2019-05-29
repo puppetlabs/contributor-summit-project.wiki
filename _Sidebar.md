@@ -3,5 +3,5 @@
 1. [Puppet module i18n: Ruby code](https://github.com/puppetlabs/contributor-summit-project/wiki/Puppet-Module-i18n:-Ruby-Code)
 1. [Puppet module i18n: Puppet code](https://github.com/puppetlabs/contributor-summit-project/wiki/Puppet-Module-i18n:-Puppet-Code)
 1. [Add module metadata](https://github.com/puppetlabs/contributor-summit-project/wiki/Add-module-metadata)
-1. [Produce a single `.pot` file for localization](https://github.com/puppetlabs/contributor-summit-project/wiki/Produce-a-single-.pot-file-for-localization)
+1. [Produce a single `.pot` file for localization](https://github.com/puppetlabs/contributor-summit-project/wiki/Merge-your-three-.pot-files-into-one)
 1. [Target location for the localized files](https://github.com/puppetlabs/contributor-summit-project/wiki/Target-locations-for-the-localized-files)
