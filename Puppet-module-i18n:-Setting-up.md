@@ -56,3 +56,5 @@ Example: https://github.com/puppetlabs/puppetlabs-mysql/blob/master/.fixtures.ym
     "version_requirement": ">= 1.0.0 < 2.0.0"
   }
 ```
+
+Example: https://github.com/puppetlabs/puppetlabs-mysql/blob/master/metadata.json
