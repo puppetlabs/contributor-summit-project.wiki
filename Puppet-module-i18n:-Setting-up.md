@@ -45,3 +45,14 @@ fixtures:
 ```
 
 Example: https://github.com/puppetlabs/puppetlabs-mysql/blob/master/.fixtures.yml#L4
+
+`metadata.yml`
+
+```yaml
+"issues_url": "https://tickets.puppetlabs.com/browse/MODULES",
+"dependencies": [
+  {
+    "name": "puppetlabs/translate",
+    "version_requirement": ">= 1.0.0 < 2.0.0"
+  }
+```
