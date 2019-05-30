@@ -11,6 +11,7 @@ The RuboCop run can be altered by adding certain flags to it, the primary ones b
 ```
 # Standard Run
 bundle exec rake rubocop
+
 # Autofix Run
 bundle exec rake rubocop:auto_correct
  
@@ -23,18 +24,22 @@ See below for examples of decorated code, with the original line shown above it:
 
 ```
 # Simple String
+
 raise ArgumentError, "Unmatched double quote"
 raise ArgumentError, _('Unmatched double quote')
  
 # Concatenated String
+
 raise ArgumentError, "Unmatched " + "double quote"
 raise ArgumentError, _('Unmatched double quote')
  
 # Interpolated String
+
 raise ArgumentError, "Unmatched double quote: #{str.inspect}" if garbage
 raise ArgumentError, _('Unmatched double quote: %{str_inspect}') % { str_inspect: str.inspect } if garbage
  
 # Multiline String
+
 raise ArgumentError, "Unmatched " \
                      "double quote"
 raise ArgumentError, _('Unmatched double quote')
@@ -49,6 +54,6 @@ Now that you have decorated the code, run the following command to generate the 
 bundle exec rake gettext:pot
 ```
 
-This command creates a file called #{module_name}.pot ( puppetlabs-accounts.pot) inside the `locales` folder. 
+This command creates a file called #{module_name}.pot (puppetlabs-accounts.pot) inside the `locales` folder. 
 
 Once this file is generated, check for any duplicates as these can cause errors further down in the code when we merge the separate `.pot` files.
