@@ -46,7 +46,7 @@ fixtures:
 
 Example: https://github.com/puppetlabs/puppetlabs-mysql/blob/master/.fixtures.yml#L4
 
-`metadata.json`
+`metadata.json`:
 
 ```json
 "issues_url": "https://tickets.puppetlabs.com/browse/MODULES",
