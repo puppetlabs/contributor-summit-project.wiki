@@ -5,4 +5,4 @@ Over the month, this wiki will grow into a collection of tutorials and documenta
 ## Contents
 
 * [[Writing-a-great-README]]
-* [[Internationalize-your-Puppet-Module]]
+* [[Internationalize-a-Puppet-Module]]
