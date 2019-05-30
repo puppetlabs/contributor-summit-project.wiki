@@ -8,7 +8,7 @@ Run the following rake task:
 bundle exec rake gettext:merge
 ```
 
-This command merges the information stored inside all three `.pot` files into one, said file being the one previously created for the decorated ruby strings. 
+This command merges all three `.pot` files into one file called `locales/<module-name>.pot`, which overwrites the Ruby file with the same name that you created earlier.
 
 If the above command fails, check for duplicate 'msgid's' inside the `.pot` files.
 
