@@ -41,7 +41,6 @@ Install a module called [puppetlabs-translate](http://github.com/puppetlabs/pupp
 fixtures:
   repositories:
     "translate": "https://github.com/puppetlabs/puppetlabs-translate"
-
 ```
 
 Example: https://github.com/puppetlabs/puppetlabs-mysql/blob/master/.fixtures.yml#L4
