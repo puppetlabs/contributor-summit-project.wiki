@@ -30,7 +30,7 @@ This document takes you through the following steps:
 
 ## 5. Merge your three .pot files into one
 
-[Produce a single .pot file before Localization](https://github.com/puppetlabs/contributor-summit-project/wiki/Produce-a-single-.pot-file-for-localization)
+[Produce a single .pot file before Localization](https://github.com/puppetlabs/contributor-summit-project/wiki/Merge-your-three-.pot-files-into-one)
 
 ## 6. Localize your one .pot file
 
