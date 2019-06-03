@@ -1,6 +1,6 @@
 ### Mark your strings for translation (Puppet)
 
-To decorate Puppet Code, use a tool called `puppet-lint` which fulfills the same role as RuboCop. When you run `puppet-lint`, it tracks down all instances where decoration is required and outputs them in a simple format.
+To decorate Puppet code, use a tool called `puppet-lint` which fulfills the same role as RuboCop. When you run `puppet-lint`, it tracks down all instances where decoration is required and outputs them in a simple format.
 
 Similar to `RuboCop`, `puppet-lint` can attempt to autocorrect the violations if the `–fix` flag is added to the command, although it does not work on interpolated strings.
 
